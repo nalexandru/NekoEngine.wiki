@@ -1,1 +1,1 @@
-Welcome to the NekoEngine wiki!
+Cross-platform 3D game engine written in C

@@ -68,6 +68,16 @@ This is a list of supported and planned features, in no particular order.
   * [ ] iOS
   * [ ] Nintendo Switch (with devkitPro)
 
+* Input
+  * Win32
+    * [x] XInput2
+    * [x] Win32 Raw Input
+    * [ ] DirectInput8
+  * Linux
+    * [ ] Controller support
+  * Mac OS X
+    * [ ] Controller support
+
 * Rendering Backends
   * [x] Direct3D12
     * [x] DXR

@@ -25,8 +25,18 @@ This is a list of supported and planned features, in no particular order.
   * [ ] Asset downloader for limited platforms (UWP, iOS)
   * [ ] Scene Editor
   * [ ] Render graph
-    * [-] Render API abstraction
+    * [ ] Render API abstraction
   * [ ] Use 16-bit indices where possible
+
+* Rendering
+  * [ ] API abstraction layer
+    * [x] Classic Rendering Pipeline
+    * [ ] Mesh shaders
+    * [ ] Ray tracing
+    * [ ] Compute
+  * [ ] Direct3D12
+  * [ ] Vulkan
+  * [ ] Metal
 
 * Assets
   * Audio
@@ -48,7 +58,7 @@ This is a list of supported and planned features, in no particular order.
   * [x] 64-bit Windows 7 & up
   * [x] Linux
     * [x] x86_64
-    * [-] arm64
+    * [ ] arm64
     * [ ] ppc, ppc64
   * [ ] OpenBSD amd64
   * [x] macOS
@@ -64,13 +74,3 @@ This is a list of supported and planned features, in no particular order.
     * [ ] Controller support
   * Mac OS X
     * [ ] Controller support
-
-* Rendering
-  * [-] API abstraction layer
-    * [x] Classic Rendering Pipeline
-    * [ ] Mesh shaders
-    * [ ] Ray tracing
-    * [ ] Compute
-  * [ ] Direct3D12
-  * [-] Vulkan
-  * [-] Metal

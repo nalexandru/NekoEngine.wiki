@@ -25,7 +25,7 @@ This is a list of supported and planned features, in no particular order.
   * [ ] Asset downloader for limited platforms (UWP, iOS)
   * [ ] Scene Editor
   * [ ] Render graph
-    * [ ] Render API abstraction
+    * [x] Render API abstraction
   * [ ] Use 16-bit indices where possible
 
 * Rendering

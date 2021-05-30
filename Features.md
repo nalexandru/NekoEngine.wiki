@@ -26,7 +26,7 @@ This is a list of supported and planned features, in no particular order.
     * [x] SSE
     * [x] Altivec
     * [x] NEON
-  * [ ] Texture resize (LOD)
+  * [ ] Mipmap generation
   * [x] Asset downloader for limited platforms (UWP, iOS)
   * [ ] Scene Editor
   * [ ] Render graph

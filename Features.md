@@ -17,26 +17,31 @@ This is a list of supported and planned features, in no particular order.
   * [ ] Scripting
     * [x] ScriptHost component
     * [ ] Script interface
+      * [x] Render
+      * [ ] Resources
+      * [x] System
+      * [ ] Scene
+      * [ ] Input
   * [x] SIMD 4x4 matrix & 4 component vector
     * [x] SSE
     * [x] Altivec
     * [x] NEON
   * [ ] Texture resize (LOD)
-  * [ ] Asset downloader for limited platforms (UWP, iOS)
+  * [x] Asset downloader for limited platforms (UWP, iOS)
   * [ ] Scene Editor
   * [ ] Render graph
     * [x] Render API abstraction
-  * [ ] Use 16-bit indices where possible
+  * [x] Use 16-bit indices where possible
 
 * Rendering
   * [ ] API abstraction layer
     * [x] Classic Rendering Pipeline
     * [ ] Mesh shaders
     * [ ] Ray tracing
-    * [ ] Compute
+    * [x] Compute
   * [ ] Direct3D12
-  * [ ] Vulkan
-  * [ ] Metal
+  * [x] Vulkan
+  * [x] Metal
 
 * Assets
   * Audio
@@ -60,7 +65,8 @@ This is a list of supported and planned features, in no particular order.
     * [x] x86_64
     * [ ] arm64
     * [ ] ppc, ppc64
-  * [ ] OpenBSD amd64
+  * [x] OpenBSD amd64
+  * [x] FreeBSD amd64
   * [x] macOS
   * [ ] Xbox One (UWP)
   * [x] iOS

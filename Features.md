@@ -31,7 +31,7 @@ This is a list of supported and planned features, in no particular order.
   * [ ] Scene Editor
   * [ ] Render graph
     * [x] Render API abstraction
-  * [x] Use 16-bit indices where possible
+  * [ ] Bullet physics integration
 
 * Rendering
   * [ ] API abstraction layer
@@ -80,3 +80,6 @@ This is a list of supported and planned features, in no particular order.
     * [ ] Controller support
   * Mac OS X
     * [ ] Controller support
+
+* Editor
+  * [ ] GNUstep/Cocoa UI

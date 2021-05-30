@@ -83,3 +83,10 @@ This is a list of supported and planned features, in no particular order.
 
 * Editor
   * [ ] GNUstep/Cocoa UI
+  * [ ] Model import
+    * [ ] DAZ 3D
+    * [ ] glTF
+    * [ ] FBX
+  * [ ] Scene editor
+  * [ ] Script editor
+  * [ ] Script debugger

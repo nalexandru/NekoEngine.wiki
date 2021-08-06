@@ -10,7 +10,7 @@ This is a list of supported and planned features, in no particular order.
   * [ ] Animation
   * [ ] Extensions
   * [ ] Networking
-  * [ ] Lighting
+  * [x] Lighting
     * [ ] Forward+ PBR
     * [ ] RTX
   * [ ] HTML/CSS/JS UI (will most likely be implemented as an extension)
@@ -29,7 +29,7 @@ This is a list of supported and planned features, in no particular order.
   * [ ] Mipmap generation
   * [x] Asset downloader for limited platforms (UWP, iOS)
   * [ ] Scene Editor
-  * [ ] Render graph
+  * [x] Render passes
     * [x] Render API abstraction
   * [ ] Bullet physics integration
 
@@ -79,7 +79,9 @@ This is a list of supported and planned features, in no particular order.
   * Linux
     * [ ] Controller support
   * Mac OS X
-    * [ ] Controller support
+    * [x] Controller support
+  * Cross-platform
+    * [ ] SteamInput
 
 * Editor
   * [ ] GNUstep/Cocoa UI

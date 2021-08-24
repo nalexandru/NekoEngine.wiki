@@ -12,6 +12,8 @@ This is a list of supported and planned features, in no particular order.
   * [ ] Networking
   * [x] Lighting
     * [ ] Forward+ PBR
+      * [x] Forward
+      * [ ] Light culling
     * [ ] RTX
   * [ ] HTML/CSS/JS UI (will most likely be implemented as an extension)
   * [ ] Scripting
@@ -28,7 +30,6 @@ This is a list of supported and planned features, in no particular order.
     * [x] NEON
   * [ ] Mipmap generation
   * [x] Asset downloader for limited platforms (UWP, iOS)
-  * [ ] Scene Editor
   * [x] Render passes
     * [x] Render API abstraction
   * [ ] Bullet physics integration
@@ -84,10 +85,12 @@ This is a list of supported and planned features, in no particular order.
     * [ ] SteamInput
 
 * Editor
-  * [ ] GNUstep/Cocoa UI
+  * [ ] GUI
+    * [ ] Cocoa / GNUstep
+    * [ ] Motif
   * [ ] Model import
     * [ ] DAZ 3D
-    * [ ] glTF
+    * [x] glTF
     * [ ] FBX
   * [ ] Scene editor
   * [ ] Script editor

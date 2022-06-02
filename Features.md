@@ -46,17 +46,6 @@ This is a list of supported and planned features, in no particular order.
   * [x] Vulkan
   * [x] Metal
 
-* Assets
-  * Audio
-    * [x] Wave
-    * [x] OGG
-  * Textures
-    * [x] JPG
-    * [x] PNG
-    * [x] DDS
-    * [x] TGA
-    * [x] HDR
-
 * Platform support
   * [x] 64-bit Windows 7 & up
   * [x] Linux
@@ -96,3 +85,12 @@ This is a list of supported and planned features, in no particular order.
     * [ ] glTF
       * [x] load glTF files
       * [ ] convert texture files
+    * Audio
+      * [x] Wave
+      * [x] OGG
+    * Textures
+      * [x] JPG
+      * [x] PNG
+      * [x] DDS
+      * [x] TGA
+      * [x] HDR

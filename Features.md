@@ -82,9 +82,12 @@ This is a list of supported and planned features, in no particular order.
   * [ ] Script editor
   * [ ] Script debugger
   * [ ] Assets
-    * [ ] glTF
-      * [x] load glTF files
-      * [ ] convert texture files
+    * Models
+      * [ ] Daz3D DUF
+      * [ ] glTF
+        * [x] load glTF files
+        * [ ] convert texture files
+      * [ ] FBX
     * Audio
       * [x] Wave
       * [x] OGG

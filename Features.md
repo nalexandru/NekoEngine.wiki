@@ -92,5 +92,7 @@ This is a list of supported and planned features, in no particular order.
   * [ ] Scene editor
   * [ ] Script editor
   * [ ] Script debugger
-  * [ ] Assets
-    * [ ] glTF
+  * [-] Assets
+    * [-] glTF
+      * [x] load glTF files
+      * [ ] convert texture files

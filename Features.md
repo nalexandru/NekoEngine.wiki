@@ -56,12 +56,6 @@ This is a list of supported and planned features, in no particular order.
     * [x] DDS
     * [x] TGA
     * [x] HDR
-  * Models
-    * [x] Engine format
-    * [x] glTF
-      * [ ] Load metallic/roughness map as RG instead of RGBA
-  * Fonts
-    * [x] Engine format
 
 * Platform support
   * [x] 64-bit Windows 7 & up
@@ -98,3 +92,5 @@ This is a list of supported and planned features, in no particular order.
   * [ ] Scene editor
   * [ ] Script editor
   * [ ] Script debugger
+  * [ ] Assets
+    * [ ] glTF

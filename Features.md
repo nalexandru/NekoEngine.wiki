@@ -11,9 +11,9 @@ This is a list of supported and planned features, in no particular order.
   * [ ] Extensions
   * [ ] Networking
   * [x] Lighting
-    * [ ] Forward+ PBR
+    * [x] Forward+ PBR
       * [x] Forward
-      * [ ] Light culling
+      * [x] Light culling
     * [ ] RTX
   * [ ] HTML/CSS/JS UI (will most likely be implemented as an extension)
   * [x] Scripting
@@ -29,7 +29,6 @@ This is a list of supported and planned features, in no particular order.
     * [x] SSE
     * [x] Altivec
     * [x] NEON
-  * [x] Mipmap generation
   * [x] Asset downloader for limited platforms (UWP, iOS)
   * [x] Render passes
     * [x] Render API abstraction
@@ -71,9 +70,8 @@ This is a list of supported and planned features, in no particular order.
 
 * Editor
   * [ ] GUI
-    * [ ] Cocoa / GNUstep
-    * [ ] Motif
-    * [ ] Win32
+    * [ ] Cocoa
+    * [ ] GTK
   * [ ] Model import
     * [ ] DAZ 3D DUF
     * [x] glTF

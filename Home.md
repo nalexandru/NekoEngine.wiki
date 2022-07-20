@@ -1,1 +1,1 @@
-Cross-platform 3D game engine written in C
+Cross-platform 3D game engine written in C11.

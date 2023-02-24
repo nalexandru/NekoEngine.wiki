@@ -25,10 +25,6 @@ This is a list of supported and planned features, in no particular order.
       * [x] System
       * [x] Scene
       * [x] Input
-  * [x] SIMD 4x4 matrix & 4 component vector
-    * [x] SSE
-    * [x] Altivec
-    * [x] NEON
   * [x] Asset downloader for limited platforms (UWP, iOS)
   * [x] Render passes
     * [x] Render API abstraction
@@ -71,9 +67,6 @@ This is a list of supported and planned features, in no particular order.
     * [ ] SteamInput
 
 * Editor
-  * [ ] GUI
-    * [ ] Cocoa
-    * [ ] GTK
   * [ ] Model import
     * [ ] DAZ 3D DUF
     * [x] glTF
@@ -87,7 +80,7 @@ This is a list of supported and planned features, in no particular order.
       * [ ] glTF
         * [x] load glTF files
         * [ ] convert texture files
-      * [ ] FBX
+      * [x] FBX
     * Audio
       * [x] Wave
       * [x] OGG

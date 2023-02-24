@@ -8,7 +8,7 @@ This is a list of supported and planned features, in no particular order.
     * [x] Console UI
   * [ ] Custom resource handlers
   * [ ] Animation
-  * [ ] Extensions
+  * [x] Plugins
   * [ ] Networking
   * [x] Lighting
     * [x] Forward+ PBR

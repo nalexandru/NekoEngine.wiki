@@ -51,11 +51,13 @@ This is a list of supported and planned features, in no particular order.
     * [x] x86_64
     * [x] arm64
     * [ ] ppc, ppc64
+    * [ ] RISC-V
   * [x] OpenBSD amd64
   * [x] FreeBSD amd64
   * [x] macOS
   * [ ] Xbox One (UWP)
   * [x] iOS
+  * [ ] Haiku
 
 * Input
   * Win32

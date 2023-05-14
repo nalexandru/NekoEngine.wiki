@@ -7,7 +7,7 @@ This is a list of supported and planned features, in no particular order.
     * [x] Variables
     * [x] Console UI
   * [ ] Custom resource handlers
-  * [ ] Animation
+  * [x] Animation
   * [x] Plugins
   * [ ] Networking
   * [x] Lighting
@@ -15,7 +15,6 @@ This is a list of supported and planned features, in no particular order.
       * [x] Forward
       * [x] Light culling
     * [ ] RTX
-  * [ ] HTML/CSS/JS UI (will most likely be implemented as an extension)
   * [x] Scripting
     * [x] Script component
     * [x] Script system
@@ -28,7 +27,7 @@ This is a list of supported and planned features, in no particular order.
   * [x] Asset downloader for limited platforms (UWP, iOS)
   * [x] Render passes
     * [x] Render API abstraction
-  * [ ] Bullet physics integration
+  * [x] Bullet physics integration
 
 * Rendering
   * [ ] API abstraction layer
@@ -84,6 +83,7 @@ This is a list of supported and planned features, in no particular order.
     * Audio
       * [x] Wave
       * [x] OGG
+      * [x] FLAC
     * Textures
       * [x] JPG
       * [x] PNG
